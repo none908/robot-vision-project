@@ -1,6 +1,6 @@
 streamlit
 ultralytics
-opencv-python-headless
+opencv-python==4.10.0.84
 pillow
 pandas
-numpy
+numpy==1.26.4
